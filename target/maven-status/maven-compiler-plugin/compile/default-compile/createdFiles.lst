@@ -1,0 +1,11 @@
+com\gamestore\controller\AuthController.class
+com\gamestore\controller\GameController.class
+com\gamestore\entity\User.class
+com\gamestore\entity\CartItem.class
+com\gamestore\test\DbTest.class
+com\gamestore\entity\Game.class
+com\gamestore\dao\UserDAO.class
+com\gamestore\entity\Category.class
+com\gamestore\dao\BaseDAO.class
+com\gamestore\entity\GameMedia.class
+com\gamestore\dao\CartItemDAO.class
